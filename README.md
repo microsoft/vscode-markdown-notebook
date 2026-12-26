@@ -10,6 +10,20 @@ This is a simple extension for opening a markdown file in a VS Code notebook. It
 - Right click a .md file, "Open With..."
 - Select "Markdown Notebook"
 
+## Development
+
+Development requires Node.js 24.23.0 or newer and npm 11.21.3 or newer. The `.nvmrc` file records the baseline Node.js version used by CI.
+
+```sh
+nvm install
+nvm use
+npm ci
+```
+
+Dependency install scripts are blocked unless the exact package and version are reviewed and listed in `allowScripts` in `package.json`.
+
+Run `npm run compile`, `npm run lint`, and `npm test` before submitting changes.
+
 # Contributing
 
 This project welcomes contributions and suggestions.  Most contributions require you to agree to a

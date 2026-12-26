@@ -8,6 +8,19 @@
 	"engines": {
 		"vscode": "^1.57.0"
 	},
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": ">=24.23.0"
+		},
+		"packageManager": {
+			"name": "npm",
+			"version": ">=11.21.3"
+		}
+	},
+	"allowScripts": {
+		"esbuild@0.28.1": true
+	},
 	"repository": {
 		"url": "https://github.com/microsoft/vscode-markdown-notebook"
 	},
@@ -58,7 +71,7 @@
 		"@vscode/test-electron": "^2.5.2",
 		"esbuild": "^0.28.1",
 		"eslint": "^10.1.0",
-		"glob": "^13.0.6",
+		"glob": "^15.0.0",
 		"mocha": "^12.0.3",
 		"typescript": "^5.9.3"
 	}
