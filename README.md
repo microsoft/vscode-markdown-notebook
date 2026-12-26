@@ -12,7 +12,7 @@ This is a simple extension for opening a markdown file in a VS Code notebook. It
 
 ## Development
 
-Use Node.js 24.23.0 and npm 11.21.3. The Node.js version is recorded in `.nvmrc`.
+Development requires Node.js 24.23.0 or newer and npm 11.21.3 or newer. The `.nvmrc` file records the baseline Node.js version used by CI.
 
 ```sh
 nvm install
