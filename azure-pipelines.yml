@@ -7,7 +7,7 @@ trigger:
 strategy:
   matrix:
     linux:
-      imageName: 'ubuntu-latest'
+      imageName: 'ubuntu-24.04'
 
 pool:
   vmImage: $(imageName)
@@ -16,7 +16,7 @@ steps:
 
 - task: UseNode@1
   inputs:
-    version: '12.x'
+    version: '24.23.0'
   displayName: 'Install Node.js'
 
 - bash: |
@@ -26,8 +26,8 @@ steps:
   condition: and(succeeded(), eq(variables['Agent.OS'], 'Linux'))
 
 - bash: |
-    echo ">>> Compile, line, test"
-    npm install
+    echo ">>> Compile, lint, test"
+    npm ci
     npm run compile
     npm run lint
     npm test
