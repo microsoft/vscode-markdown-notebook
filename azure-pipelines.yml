@@ -16,7 +16,8 @@ steps:
 
 - task: UseNode@1
   inputs:
-    version: '24.23.0'
+    versionSource: 'fromFile'
+    versionFilePath: '.nvmrc'
   displayName: 'Install Node.js'
 
 - bash: |
